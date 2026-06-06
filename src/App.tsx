@@ -28,28 +28,28 @@ const gallery: GalleryItem[] = [
     name: 'Blend Latinoamericano',
     type: 'Arabica + Robusta',
     color: 'Dorado',
-    image: '/assets/blend-latinoamericano-dorado.jpg',
+    image: '/assets/blend-latinoamericano-dorado.png',
   },
   {
     id: 'blend-latino-negro',
     name: 'Blend Latinoamericano',
     type: 'Arabica + Robusta',
     color: 'Negro',
-    image: '/assets/blend-latinoamericano-negro.jpg',
+    image: '/assets/blend-latinoamericano-negro.png',
   },
   {
     id: 'colombia-huila-amarillo',
     name: 'Colombia Huila',
     type: 'Arabica - Caturra',
     color: 'Amarillo',
-    image: '/assets/colombia-huila-amarillo.png',
+    image: '/assets/colombia-huila-amarillo.jpg',
   },
   {
     id: 'arabica-crema',
     name: 'Arabica',
     type: 'Catuai Amarillo',
     color: 'Crema',
-    image: '/assets/arabica-crema.jpg',
+    image: '/assets/arabica-crema.png',
   },
   {
     id: 'robusta-blanco',
@@ -63,7 +63,7 @@ const gallery: GalleryItem[] = [
     name: 'Blend Clasico',
     type: 'Arabica 70% / Robusta 30%',
     color: 'Dorado',
-    image: '/assets/blend-dorado.jpg',
+    image: '/assets/blend-dorado.png',
   },
 ];
 
